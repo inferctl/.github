@@ -11,3 +11,5 @@ Agent-first: every command has stable JSON envelopes, error codes, and copy-past
 **Status:** private evaluation. Launching soon.
 
 **More:** [inferctl.dev](https://inferctl.dev)
+
+<sub>An [Ozhiaki Labs](https://ozhiaki.com) project.</sub>
